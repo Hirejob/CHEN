@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '813987664540350');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=813987664540350&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>徵才｜陳世軒議員辦公室・地方民意數位整理員</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Space+Mono:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+
+  :root {
+    --ink: #0d0d0d;
+    --paper: #f5f0e8;
+    --accent: #c8382a;
+    --gold: #b8922a;
+    --light: #faf7f2;
+    --mid: #e0d8c8;
+    --gray: #888070;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Noto Sans TC', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 28px 80px;
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 39px, #d8cfc0 39px, #d8cfc0 40px),
+      repeating-linear-gradient(90deg, transparent, transparent 39px, #d8cfc0 39px, #d8cfc0 40px),
+      var(--light);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(200,56,42,.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-stamp {
+    display: inline-block;
+    border: 2.5px solid var(--accent);
+    color: var(--accent);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: .2em;
+    padding: 5px 14px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    animation: fadeDown .6s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: clamp(2.4rem, 8vw, 4.6rem);
+    line-height: 1.1;
+    margin-bottom: 10px;
+    animation: fadeDown .7s .1s ease both;
+  }
+
+  .hero-title em {
+    font-style: normal;
+    color: var(--accent);
+    position: relative;
+  }
+
+  .hero-title em::after {
+    content: '';
+    position: absolute;
+    bottom: 2px; left: 0; right: 0;
+    height: 4px;
+    background: var(--accent);
+    opacity: .25;
+  }
+
+  .hero-sub {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(.95rem, 3.5vw, 1.2rem);
+    color: var(--gray);
+    margin-bottom: 12px;
+    animation: fadeDown .7s .18s ease both;
+  }
+
+  .hero-divider {
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    margin: 22px auto;
+    animation: expand .8s .28s ease both;
+  }
+
+  .hero-pitch {
+    max-width: 480px;
+    font-size: clamp(.93rem, 3vw, 1.05rem);
+    color: #444;
+    margin-bottom: 38px;
+    animation: fadeDown .7s .32s ease both;
+  }
+
+  .hero-pitch strong { color: var(--ink); }
+
+  .cta-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: .06em;
+    padding: 16px 40px;
+    text-decoration: none;
+    border: 2.5px solid var(--accent);
+    transition: background .2s, color .2s, transform .15s;
+    animation: fadeDown .7s .42s ease both;
+  }
+
+  .cta-btn::after { content: ' →'; }
+  .cta-btn:hover { background: transparent; color: var(--accent); transform: translateY(-2px); }
+
+  .hero-note {
+    margin-top: 16px;
+    font-size: .8rem;
+    color: var(--gray);
+    font-family: 'Space Mono', monospace;
+    animation: fadeDown .7s .52s ease both;
+  }
+
+  /* SECTIONS */
+  .wrap {
+    padding: 60px 28px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .tag {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: .18em;
+    padding: 4px 12px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .tag.red  { background: var(--accent); }
+  .tag.gold { background: var(--gold); }
+  .tag.inv  { background: transparent; color: var(--paper); border: 1px solid #444; }
+
+  .sec-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: clamp(1.5rem, 5.5vw, 2rem);
+    line-height: 1.25;
+    margin-bottom: 16px;
+  }
+
+  .sec-body {
+    font-size: .96rem;
+    color: #444;
+    line-height: 1.9;
+  }
+
+  /* DARK BAND */
+  .dark {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .dark .sec-title { color: var(--paper); }
+  .dark .sec-body  { color: #bbb; }
+
+  /* PERKS */
+  .perk-list { margin-top: 8px; }
+
+  .perk-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--mid);
+  }
+
+  .perk-item:last-child { border-bottom: none; }
+
+  .perk-num {
+    font-family: 'Space Mono', monospace;
+    font-size: .72rem;
+    color: var(--accent);
+    font-weight: 700;
+    min-width: 22px;
+    padding-top: 4px;
+  }
+
+  .perk-content h3 {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 700;
+    font-size: .98rem;
+    margin-bottom: 5px;
+  }
+
+  .perk-content p { font-size: .88rem; color: #555; line-height: 1.75; }
+
+  .badge {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    font-size: .7rem;
+    font-family: 'Space Mono', monospace;
+    padding: 2px 8px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+
+  /* TASKS */
+  .task-list { list-style: none; margin-top: 14px; }
+
+  .task-list li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--mid);
+    font-size: .92rem;
+    color: #333;
+  }
+
+  .task-list li:last-child { border-bottom: none; }
+
+  .task-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: .68rem;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 3px 7px;
+    min-width: 38px;
+    text-align: center;
+    margin-top: 2px;
+    letter-spacing: .04em;
+    flex-shrink: 0;
+  }
+
+  /* SALARY */
+  .salary-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    font-size: .87rem;
+  }
+
+  .salary-table th {
+    font-family: 'Space Mono', monospace;
+    font-size: .7rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gray);
+    text-align: left;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+  }
+
+  .salary-table td {
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+    color: #ccc;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+
+  .salary-table tr:last-child td { border-bottom: none; }
+
+  .salary-table td:last-child {
+    font-family: 'Space Mono', monospace;
+    color: var(--gold);
+    text-align: right;
+    font-weight: 700;
+    font-size: .84rem;
+  }
+
+  .salary-highlight {
+    margin-top: 26px;
+    padding: 18px 20px;
+    border: 1px solid #333;
+    border-left: 4px solid var(--gold);
+  }
+
+  .salary-highlight p { font-size: .84rem; color: #888; }
+
+  .salary-highlight .amt {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.55rem;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    margin-top: 6px;
+  }
+
+  /* WHO */
+  .who-list { list-style: none; margin-top: 14px; display: flex; flex-direction: column; gap: 14px; }
+
+  .who-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 18px;
+    background: var(--paper);
+    border: 1px solid var(--mid);
+  }
+
+  .who-emoji { font-size: 1.4rem; min-width: 32px; text-align: center; flex-shrink: 0; }
+
+  .who-item h3 {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 700;
+    font-size: .95rem;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+
+  .who-item p { font-size: .87rem; color: #555; }
+
+  /* BOTTOM CTA */
+  .bottom-cta {
+    background: var(--accent);
+    padding: 70px 28px 80px;
+    text-align: center;
+  }
+
+  .bottom-cta .label {
+    font-family: 'Space Mono', monospace;
+    font-size: .73rem;
+    letter-spacing: .2em;
+    color: rgba(255,255,255,.6);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .bottom-cta h2 {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: clamp(1.6rem, 6vw, 2.4rem);
+    color: #fff;
+    margin-bottom: 18px;
+    line-height: 1.25;
+  }
+
+  .bottom-cta p {
+    color: rgba(255,255,255,.75);
+    font-size: .9rem;
+    max-width: 380px;
+    margin: 0 auto 34px;
+  }
+
+  .cta-btn-w {
+    display: inline-block;
+    background: #fff;
+    color: var(--accent);
+    font-family: 'Noto Sans TC', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: .06em;
+    padding: 16px 40px;
+    text-decoration: none;
+    border: 2.5px solid #fff;
+    transition: background .2s, color .2s, transform .15s;
+  }
+
+  .cta-btn-w::after { content: ' →'; }
+  .cta-btn-w:hover { background: transparent; color: #fff; transform: translateY(-2px); }
+
+  footer {
+    background: var(--ink);
+    color: #555;
+    text-align: center;
+    padding: 22px 20px;
+    font-family: 'Space Mono', monospace;
+    font-size: .7rem;
+    letter-spacing: .06em;
+  }
+
+  .hr { border: none; border-top: 1px solid var(--mid); }
+
+  /* REVEAL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .55s ease, transform .55s ease;
+  }
+
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ANIMATIONS */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-14px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes expand {
+    from { width: 0; }
+    to   { width: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-stamp">全遠端・正在招募</div>
+
+  <h1 class="hero-title">
+    讓你的<em>整理控</em>本能<br>
+    改變這座城市
+  </h1>
+
+  <p class="hero-sub">陳世軒議員辦公室・地方民意數位整理員</p>
+  <div class="hero-divider"></div>
+
+  <p class="hero-pitch">
+    不用出門，不用打卡。<br>
+    你的邏輯分析，直接化為<strong>議員的施政依據</strong>。<br>
+    每週結算，月入最高 <strong>NT$45,000+</strong>。
+  </p>
+
+  <a href="https://lin.ee/neoInso" class="cta-btn">立即應徵</a>
+  <p class="hero-note">加入 LINE 了解詳情</p>
+</section>
+
+<!-- WHY -->
+<div class="dark">
+  <div class="wrap reveal">
+    <div class="tag inv">Why Us</div>
+    <h2 class="sec-title">為什麼你的能力，在這裡最值錢？</h2>
+    <p class="sec-body">
+      議員辦公室每天承接數百件陳情——馬路坑洞、路燈故障、長照申請、校園安全。這些聲音散落在社群，從未被系統整理。<br><br>
+      我們正在找具備 <strong style="color:#fff;">邏輯分析力與社會關懷</strong> 的數位夥伴，把零散的民怨「數據化」、「結構化」，讓施政直擊問題核心。
+    </p>
+  </div>
+</div>
+
+<!-- PERKS -->
+<hr class="hr">
+<div class="wrap reveal">
+  <div class="tag red">6 大亮點</div>
+  <h2 class="sec-title">這份工作，為什麼值得你認真看</h2>
+
+  <div class="perk-list">
+    <div class="perk-item">
+      <div class="perk-num">01</div>
+      <div class="perk-content">
+        <h3>極致時空彈性 ⏰</h3>
+        <p>全遠端自主管理，斜槓族、在家照顧者或學生皆可。只要有電腦與網路，隨時可開工。</p>
+      </div>
+    </div>
+    <div class="perk-item">
+      <div class="perk-num">02</div>
+      <div class="perk-content">
+        <h3>論件計酬・每週結算 💰</h3>
+        <p>邏輯與效率直接反映收入，每週一結算，不拖欠。</p>
+      </div>
+    </div>
+    <div class="perk-item">
+      <div class="perk-num">03</div>
+      <div class="perk-content">
+        <h3>數位工具補貼 <span class="badge">$5,000/月</span></h3>
+        <p>固定補貼筆電折舊、網路通訊與雲端軟體費用，遠端工作零負擔。</p>
+      </div>
+    </div>
+    <div class="perk-item">
+      <div class="perk-num">04</div>
+      <div class="perk-content">
+        <h3>法律與行政培訓 📚</h3>
+        <p>免費線上培訓，累積公部門實務思維，不只是兼職，更是加速成長的機會。</p>
+      </div>
+    </div>
+    <div class="perk-item">
+      <div class="perk-num">05</div>
+      <div class="perk-content">
+        <h3>結案追蹤獎金 <span class="badge">$2,000/件</span></h3>
+        <p>案件被採納為質詢素材或促成地方建設結案，額外發放獎金。</p>
+      </div>
+    </div>
+    <div class="perk-item">
+      <div class="perk-num">06</div>
+      <div class="perk-content">
+        <h3>參與民主的實質成就感 🏙️</h3>
+        <p>透過你的分類與標註，讓每一張陳情單成為改善城市的有效數據。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TASKS -->
+<hr class="hr">
+<div class="wrap reveal">
+  <div class="tag">工作內容</div>
+  <h2 class="sec-title">你每天實際做什麼？</h2>
+  <p class="sec-body" style="margin-bottom:12px;">我們提供完整 SOP，你只需負責五件事：</p>
+
+  <ul class="task-list">
+    <li>
+      <span class="task-tag">分類</span>
+      判斷案件歸屬（交通、環衛、社福等）
+    </li>
+    <li>
+      <span class="task-tag">標籤</span>
+      鎖定政策受眾，如守護學子、銀髮關懷
+    </li>
+    <li>
+      <span class="task-tag">評級</span>
+      依緊急程度給予 A/B/C 優先順序評分
+    </li>
+    <li>
+      <span class="task-tag">摘要</span>
+      將情緒性敘述轉譯為具行政邏輯的案情摘要
+    </li>
+    <li>
+      <span class="task-tag">保密</span>
+      嚴格守護民眾隱私，簽署 NDA 協議
+    </li>
+  </ul>
+</div>
+
+<!-- SALARY -->
+<div class="dark">
+  <div class="wrap reveal">
+    <div class="tag gold">薪資試算</div>
+    <h2 class="sec-title">每週結算，收入一目瞭然</h2>
+
+    <table class="salary-table">
+      <thead>
+        <tr>
+          <th>項目</th>
+          <th style="text-align:right;">收益</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>基礎整理費<br><small style="color:#666;">每 10 份陳情算一件</small></td>
+          <td>$100 / 件</td>
+        </tr>
+        <tr>
+          <td>優質摘要加成<br><small style="color:#666;">行政邏輯精煉摘要</small></td>
+          <td>+$100 / 件</td>
+        </tr>
+        <tr>
+          <td>數位工具補貼<br><small style="color:#666;">固定發放</small></td>
+          <td>$5,000 / 月</td>
+        </tr>
+        <tr>
+          <td>結案追蹤獎金<br><small style="color:#666;">質詢採納或結案</small></td>
+          <td>$2,000 / 件</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="salary-highlight">
+      <p>目標任務：每週完成 50 件，表現優異者</p>
+      <span class="amt">NT$ 25,000 – $45,000+ / 月</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHO -->
+<hr class="hr">
+<div class="wrap reveal">
+  <div class="tag">我們在找你</div>
+  <h2 class="sec-title">對號入座，你是哪一種人？</h2>
+
+  <ul class="who-list">
+    <li class="who-item">
+      <span class="who-emoji">🗂️</span>
+      <div>
+        <h3>邏輯控</h3>
+        <p>看到亂七八糟的資訊，就有想分類歸檔的衝動。</p>
+      </div>
+    </li>
+    <li class="who-item">
+      <span class="who-emoji">🔤</span>
+      <div>
+        <h3>轉譯員</h3>
+        <p>能從民眾的抱怨中，聽出背後的實質需求。</p>
+      </div>
+    </li>
+    <li class="who-item">
+      <span class="who-emoji">☁️</span>
+      <div>
+        <h3>數位游牧</h3>
+        <p>熟悉雲端工具，具備高度自我管理能力。</p>
+      </div>
+    </li>
+    <li class="who-item">
+      <span class="who-emoji">🔒</span>
+      <div>
+        <h3>守口如瓶</h3>
+        <p>視資訊安全為第一要務，具備職業道德。</p>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<!-- BOTTOM CTA -->
+<section class="bottom-cta reveal">
+  <p class="label">立即加入</p>
+  <h2>準備好了嗎？<br>讓城市因你而不同</h2>
+  <p>加入 LINE 與我們聯絡，全程遠端，回覆快速。</p>
+  <a href="https://lin.ee/neoInso" class="cta-btn-w">立即應徵</a>
+</section>
+
+<footer>© 陳世軒議員辦公室 ・ 地方民意數位整理員招募</footer>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: .1 });
+  els.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
